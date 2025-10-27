@@ -1,0 +1,11 @@
+C:\Users\pc\source\repos\assignment2\ToDoListLibrary\ToDoListLibrary\bin\Debug\net8.0\ToDoListLibrary.deps.json
+C:\Users\pc\source\repos\assignment2\ToDoListLibrary\ToDoListLibrary\bin\Debug\net8.0\ToDoListLibrary.dll
+C:\Users\pc\source\repos\assignment2\ToDoListLibrary\ToDoListLibrary\bin\Debug\net8.0\ToDoListLibrary.pdb
+C:\Users\pc\source\repos\assignment2\ToDoListLibrary\ToDoListLibrary\obj\Debug\net8.0\ToDoListLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\source\repos\assignment2\ToDoListLibrary\ToDoListLibrary\obj\Debug\net8.0\ToDoListLibrary.AssemblyInfoInputs.cache
+C:\Users\pc\source\repos\assignment2\ToDoListLibrary\ToDoListLibrary\obj\Debug\net8.0\ToDoListLibrary.AssemblyInfo.cs
+C:\Users\pc\source\repos\assignment2\ToDoListLibrary\ToDoListLibrary\obj\Debug\net8.0\ToDoListLibrary.csproj.CoreCompileInputs.cache
+C:\Users\pc\source\repos\assignment2\ToDoListLibrary\ToDoListLibrary\obj\Debug\net8.0\ToDoListLibrary.dll
+C:\Users\pc\source\repos\assignment2\ToDoListLibrary\ToDoListLibrary\obj\Debug\net8.0\refint\ToDoListLibrary.dll
+C:\Users\pc\source\repos\assignment2\ToDoListLibrary\ToDoListLibrary\obj\Debug\net8.0\ToDoListLibrary.pdb
+C:\Users\pc\source\repos\assignment2\ToDoListLibrary\ToDoListLibrary\obj\Debug\net8.0\ref\ToDoListLibrary.dll

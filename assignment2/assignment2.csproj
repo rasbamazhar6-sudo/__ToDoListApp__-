@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="ToDoAppLibrary">
+      <HintPath>..\..\ToDoAppLibrary\bin\Debug\net8.0\ToDoAppLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="ToDoListLibrary">
+      <HintPath>..\ToDoListLibrary\ToDoListLibrary\bin\Debug\net8.0\ToDoListLibrary.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
